@@ -1,1 +1,1 @@
-o jum
+o jum mae ryo
